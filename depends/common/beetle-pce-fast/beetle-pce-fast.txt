@@ -1,1 +1,1 @@
-beetle-pce-fast https://github.com/libretro/beetle-pce-fast-libretro/archive/2de1ce1c3f237b161c126c54ba407990bb86d1e9.tar.gz
+beetle-pce-fast https://github.com/libretro/beetle-pce-fast-libretro/archive/2e08e70fdb558ad865b738d48ffab5b03c4716e7.tar.gz
