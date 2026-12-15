@@ -31,7 +31,7 @@
 		<summary lang="cs_CZ">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
 		<summary lang="da_DK">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
 		<summary lang="en_GB">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
-		<summary lang="es_ES">NEC - PC Engine / CD (Beetle PCE RÁPIDO)</summary>
+		<summary lang="es_ES">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
 		<summary lang="ga">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
 		<summary lang="it_IT">NEC - PC Engine / CD (Beetle PCE FAST)</summary>
 		<summary lang="ru_RU">NEC — PC Engine / CD (Beetle PCE FAST)</summary>
@@ -42,7 +42,7 @@
 		<description lang="da_DK">Beetle PC Engine Fast er en fork af Mednafens PC Engine Fast-driver.[CR][CR]Sammenlignet med Beetle PC Engine bytter den hurtige version typisk unødvendig nøjagtighed væk til fordel for hastighed.</description>
 		<description lang="de_DE">Beetle PC Engine Fast ist ein Fork des Treibers PC Engine Fast von Mednafen.[CR][CR]Im Vergleich zu Beetle PC Engine verzichtet die schnelle Version auf typischerweise unnötige Genauigkeit zu Gunsten von Geschwindigkeit.</description>
 		<description lang="en_GB">Beetle PC Engine Fast is a fork of Mednafen&apos;s PC Engine Fast driver.[CR][CR]Compared to Beetle PC Engine, the fast version trades away typically unnecessary accuracy in favor of speed.</description>
-		<description lang="es_ES">Beetle PC Engine Fast es una bifurcación del controlador PC Engine Fast de Mednafen[CR][CR]En comparación con Beetle PC Engine, la versión rápida sustituye la precisión innecesaria por la velocidad.</description>
+		<description lang="es_ES">Beetle PC Engine Fast es una bifurcación del controlador PC Engine Fast de Mednafen.[CR][CR]En comparación con Beetle PC Engine, la versión rápida sacrifica una precisión normalmente innecesaria en favor de la velocidad.</description>
 		<description lang="ga">Is forc de thiománaí Mednafen PC Engine Fast é Beetle PC Engine Fast.[CR][CR]I gcomparáid le Beetle PC Engine, cuireann an leagan tapa cruinneas neamhriachtanach ar leataobh ar mhaithe le luas.</description>
 		<description lang="it_IT">Beetle PC Engine Fast è un fork del driver PC Engine Fast di Mednafen.[CR][CR]Rispetto a Beetle PC Engine, la versione veloce rinuncia alla precisione solitamente non necessaria in favore della velocità.</description>
 		<description lang="ru_RU">Beetle PC Engine Fast — это форк драйвера PC Engine Fast от Mednafen.[CR][CR]По сравнению с Beetle PC Engine, быстрая версия жертвует обычно ненужной точностью в пользу скорости.</description>
