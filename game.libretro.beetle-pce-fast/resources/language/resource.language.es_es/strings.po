@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pce-fast\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 21:22+0000\n"
+"PO-Revision-Date: 2026-12-19 09:53+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pce-fast/es_es/>\n"
 "Language: es_es\n"
@@ -31,15 +31,15 @@ msgstr "Paleta de Colores"
 
 msgctxt "#30002"
 msgid "Frameskip"
-msgstr "Omisión de fotogramas"
+msgstr "Salto de Fotogramas"
 
 msgctxt "#30003"
 msgid "Frameskip Threshold (%)"
-msgstr "Umbral de Omisión de Fotogramas (%)"
+msgstr "Umbral de Salto de Fotogramas (%)"
 
 msgctxt "#30004"
 msgid "Horizontal Overscan (352 Width Mode Only)"
-msgstr "Sobrebarrido Horizontal (Solo para el Modo de 352 px de Ancho)"
+msgstr "Overscan Horizontal (Solo para el Modo de 352 px de Ancho)"
 
 msgctxt "#30005"
 msgid "Initial Scanline"
@@ -115,11 +115,11 @@ msgstr "Retardo del Turbo"
 
 msgctxt "#30023"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Caché de Imagen de CD (Es Necesario Reiniciar)"
+msgstr "Caché de Imagen de CD (Requiere Reiniciar)"
 
 msgctxt "#30024"
 msgid "CD BIOS (Restart Required)"
-msgstr "BIOS del CD (Es Necesario Reiniciar)"
+msgstr "BIOS del CD (Requiere Reiniciar)"
 
 msgctxt "#30029"
 msgid "No Sprite Limit"
@@ -127,7 +127,7 @@ msgstr "Desactivar Límite de Sprites"
 
 msgctxt "#30030"
 msgid "CPU Overclock Multiplier (Restart Required)"
-msgstr "Multiplicador de Velocidad de la CPU (Es Necesario Reiniciar)"
+msgstr "Multiplicador de Velocidad de la CPU (Requiere Reiniciar)"
 
 msgctxt "#30031"
 msgid "CD Ignore EDC/L-EC Errors"
@@ -147,19 +147,19 @@ msgstr "Vídeo compuesto intentará recrear la salida de vídeo original de la c
 
 msgctxt "#30036"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Omite fotogramas para no saturar el búfer de audio (chasquidos en el sonido). Mejora el rendimiento a costa de perder fluidez visual. Selección automática omite fotogramas según lo aconseje el front-end. El valor Manual utiliza el ajuste Umbral de omisión de fotogramas (%)."
+msgstr "Omite fotogramas para evitar el vaciado del búfer de audio (chasquidos). Mejora el rendimiento a costa de la fluidez visual. 'Automático' omite fotogramas cuando lo indica el frontend. 'Manual' usa el ajuste 'Umbral de Salto de Fotogramas (%)'."
 
 msgctxt "#30037"
 msgid "Auto"
-msgstr "Selección automática"
+msgstr "Automático"
 
 msgctxt "#30038"
 msgid "Manual"
-msgstr "Selección manual"
+msgstr "Manual"
 
 msgctxt "#30039"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr "Cuando la omisión de fotogramas esté configurada como Manual, este ajuste especifica el umbral de ocupación del búfer de audio (en porcentaje) por debajo del cual se omitirán fotogramas. Un valor más elevado reduce el riesgo de chasquidos omitiendo fotogramas con una mayor frecuencia."
+msgstr "Cuando 'Salto de Fotogramas' está en 'Manual', especifica el umbral de ocupación del búfer de audio (porcentaje) por debajo del cual se omiten fotogramas. Los valores más altos reducen el riesgo de chasquidos haciendo que se omitan fotogramas con más frecuencia."
 
 msgctxt "#30040"
 msgid "33 (Default)"
@@ -207,23 +207,23 @@ msgstr "Cuando se pulsen a la vez los botones RUN y SELECT, esta opción desacti
 
 msgctxt "#30051"
 msgid "Choose if port 1 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 1 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 1 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30052"
 msgid "Choose if port 2 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 2 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 2 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30053"
 msgid "Choose if port 3 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 3 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 3 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30054"
 msgid "Choose if port 4 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 4 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 4 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30055"
 msgid "Choose if port 5 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 5 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 5 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30056"
 msgid "Enable the turbo toggle hotkeys (buttons III and IV)."
@@ -299,7 +299,7 @@ msgstr "Carga la imagen de CD entera en la memoria al arrancar. Podría reducir 
 
 msgctxt "#30074"
 msgid "Most games can run on 'System Card 3'. 'Games Express' is needed for several unlicensed games."
-msgstr "La mayoría de juegos pueden ejecutarse con System Card 3. Games Express es necesario para varios juegos sin licencia."
+msgstr "La mayoría de juegos pueden ejecutarse con 'System Card 3'. 'Games Express' es necesario para varios juegos sin licencia."
 
 msgctxt "#30075"
 msgid "Higher values enable faster loading times but can cause issues with a couple of games."
