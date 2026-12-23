@@ -133,10 +133,6 @@ msgctxt "#30031"
 msgid "CD Ignore EDC/L-EC Errors"
 msgstr "CD は EDC/L-EC エラーを無視する"
 
-msgctxt "#30032"
-msgid "(CD) ADPCM Low-pass Filter"
-msgstr ""
-
 msgctxt "#30033"
 msgid "Video"
 msgstr "ビデオ"
